@@ -1,0 +1,482 @@
+[
+  {
+    "id": "f1353f24-35cf-475e-bfa5-f65812385a75",
+    "timestamp": "2026-05-04T19:56:50.576744",
+    "label": "BST \u2014 50, 30, 70, 20, 40, 60\u2026",
+    "tree_type": "bst",
+    "numbers": [
+      50,
+      30,
+      70,
+      20,
+      40,
+      60,
+      80,
+      10,
+      25,
+      35,
+      45,
+      55,
+      65,
+      75,
+      85,
+      5,
+      15,
+      22,
+      27,
+      33,
+      37,
+      43,
+      47,
+      53,
+      57
+    ],
+    "tree_data": {
+      "val": 50,
+      "left": {
+        "val": 30,
+        "left": {
+          "val": 20,
+          "left": {
+            "val": 10,
+            "left": {
+              "val": 5,
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "val": 15,
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "val": 25,
+            "left": {
+              "val": 22,
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "val": 27,
+              "left": null,
+              "right": null
+            }
+          }
+        },
+        "right": {
+          "val": 40,
+          "left": {
+            "val": 35,
+            "left": {
+              "val": 33,
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "val": 37,
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "val": 45,
+            "left": {
+              "val": 43,
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "val": 47,
+              "left": null,
+              "right": null
+            }
+          }
+        }
+      },
+      "right": {
+        "val": 70,
+        "left": {
+          "val": 60,
+          "left": {
+            "val": 55,
+            "left": {
+              "val": 53,
+              "left": null,
+              "right": null
+            },
+            "right": {
+              "val": 57,
+              "left": null,
+              "right": null
+            }
+          },
+          "right": {
+            "val": 65,
+            "left": null,
+            "right": null
+          }
+        },
+        "right": {
+          "val": 80,
+          "left": {
+            "val": 75,
+            "left": null,
+            "right": null
+          },
+          "right": {
+            "val": 85,
+            "left": null,
+            "right": null
+          }
+        }
+      }
+    },
+    "traversals": {
+      "preorder": [
+        50,
+        30,
+        20,
+        10,
+        5,
+        15,
+        25,
+        22,
+        27,
+        40,
+        35,
+        33,
+        37,
+        45,
+        43,
+        47,
+        70,
+        60,
+        55,
+        53,
+        57,
+        65,
+        80,
+        75,
+        85
+      ],
+      "inorder": [
+        5,
+        10,
+        15,
+        20,
+        22,
+        25,
+        27,
+        30,
+        33,
+        35,
+        37,
+        40,
+        43,
+        45,
+        47,
+        50,
+        53,
+        55,
+        57,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85
+      ],
+      "postorder": [
+        5,
+        15,
+        10,
+        22,
+        27,
+        25,
+        20,
+        33,
+        37,
+        35,
+        43,
+        47,
+        45,
+        40,
+        30,
+        53,
+        57,
+        55,
+        65,
+        60,
+        75,
+        85,
+        80,
+        70,
+        50
+      ],
+      "levelorder": [
+        50,
+        30,
+        70,
+        20,
+        40,
+        60,
+        80,
+        10,
+        25,
+        35,
+        45,
+        55,
+        65,
+        75,
+        85,
+        5,
+        15,
+        22,
+        27,
+        33,
+        37,
+        43,
+        47,
+        53,
+        57
+      ]
+    }
+  },
+  {
+    "id": "857b087f-370d-418e-ae68-6f7bfc63c956",
+    "timestamp": "2026-05-04T19:51:45.281809",
+    "label": "MINHEAP \u2014 25, 10, 40, 30, 60, 20\u2026",
+    "tree_type": "minheap",
+    "numbers": [
+      25,
+      10,
+      40,
+      30,
+      60,
+      20,
+      50,
+      15
+    ],
+    "tree_data": {
+      "val": 10,
+      "left": {
+        "val": 15,
+        "left": {
+          "val": 25,
+          "left": {
+            "val": 30,
+            "left": null,
+            "right": null
+          },
+          "right": null
+        },
+        "right": {
+          "val": 60,
+          "left": null,
+          "right": null
+        }
+      },
+      "right": {
+        "val": 20,
+        "left": {
+          "val": 40,
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "val": 50,
+          "left": null,
+          "right": null
+        }
+      },
+      "heap_array": [
+        10,
+        15,
+        20,
+        25,
+        60,
+        40,
+        50,
+        30
+      ]
+    },
+    "traversals": {
+      "preorder": [
+        10,
+        15,
+        25,
+        30,
+        60,
+        20,
+        40,
+        50
+      ],
+      "inorder": [
+        30,
+        25,
+        15,
+        60,
+        10,
+        40,
+        20,
+        50
+      ],
+      "postorder": [
+        30,
+        25,
+        60,
+        15,
+        40,
+        50,
+        20,
+        10
+      ],
+      "levelorder": [
+        10,
+        15,
+        20,
+        25,
+        60,
+        40,
+        50,
+        30
+      ]
+    }
+  },
+  {
+    "id": "c1edb37a-e615-474b-8ce2-8d5a453ab39f",
+    "timestamp": "2026-05-04T19:49:42.199727",
+    "label": "MINHEAP \u2014 6, 7, 8, 9, 10",
+    "tree_type": "minheap",
+    "numbers": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "tree_data": {
+      "val": 6,
+      "left": {
+        "val": 7,
+        "left": {
+          "val": 9,
+          "left": null,
+          "right": null
+        },
+        "right": {
+          "val": 10,
+          "left": null,
+          "right": null
+        }
+      },
+      "right": {
+        "val": 8,
+        "left": null,
+        "right": null
+      },
+      "heap_array": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "traversals": {
+      "preorder": [
+        6,
+        7,
+        9,
+        10,
+        8
+      ],
+      "inorder": [
+        9,
+        7,
+        10,
+        6,
+        8
+      ],
+      "postorder": [
+        9,
+        10,
+        7,
+        8,
+        6
+      ],
+      "levelorder": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  },
+  {
+    "id": "9aa9b381-f1d7-4819-a04a-bf281ae461a8",
+    "timestamp": "2026-05-04T19:48:41.735731",
+    "label": "BST \u2014 6, 7, 8, 9, 10",
+    "tree_type": "bst",
+    "numbers": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "tree_data": {
+      "val": 6,
+      "left": null,
+      "right": {
+        "val": 7,
+        "left": null,
+        "right": {
+          "val": 8,
+          "left": null,
+          "right": {
+            "val": 9,
+            "left": null,
+            "right": {
+              "val": 10,
+              "left": null,
+              "right": null
+            }
+          }
+        }
+      }
+    },
+    "traversals": {
+      "preorder": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "inorder": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "postorder": [
+        10,
+        9,
+        8,
+        7,
+        6
+      ],
+      "levelorder": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  }
+]
